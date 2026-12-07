@@ -1,14 +1,14 @@
-# Research notes
+# My research notes
 
-A public collection of non-confidential notes on technology, semiconductors, AI infrastructure and investing.
+A public collection of non-confidential notes on technology, AI infrastructure, semiconductors, and investing.
 
 ## Start here
 
-- [AI infrastructure](ai-infrastructure.md)
+- [AI infrastructure](ai/ai-infrastructure.md)
 
 ## How I use this site
 
-- One note per theme or topic
+- One note per company, theme, earnings release, or article
 - Date every note
 - Separate facts from interpretation
-- Nothing confidential goes here
+- Link related notes
