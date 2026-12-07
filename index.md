@@ -6,6 +6,8 @@ A public collection of non-confidential notes on technology, AI infrastructure, 
 
 - [AI infrastructure](ai/ai-infrastructure.md)
 - [TMT note: A weekend of AI confidence shocks](notes/2026-12-06-tmt-note-a-weekend-of-ai-confidence-shocks.md)
+- [Neocloud thoughts: summary](notes/2026-12-07-neocloud-thoughts-summary.md)
+- [Neocloud thoughts: transcript](notes/2026-12-07-neocloud-thoughts.md)
 
 ## How I use this site
 
