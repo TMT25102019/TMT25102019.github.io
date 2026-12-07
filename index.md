@@ -5,6 +5,7 @@ A public collection of non-confidential notes on technology, AI infrastructure, 
 ## Start here
 
 - [AI infrastructure](ai/ai-infrastructure.md)
+- [TMT note: A weekend of AI confidence shocks](notes/2026-12-06-tmt-note-a-weekend-of-ai-confidence-shocks.md)
 
 ## How I use this site
 
