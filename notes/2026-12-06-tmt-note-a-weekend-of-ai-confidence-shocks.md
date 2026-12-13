@@ -1,68 +1,65 @@
-# OpenAI: growth versus run-rate momentum
+# OpenAI: from a run-rate pause to a monetisation problem
 
-*Updated 10 December 2026. Consolidated research note.*
+*Updated 13 December 2026. Consolidated research note, reframed after the second WSJ report on OpenAI's internal figures.*
 
-> **OpenAI’s growth has not necessarily stopped; what appears to have stopped is the acceleration in its revenue run-rate.**
+> **OpenAI's growth has not stopped, but the evidence now points to a broad-based monetisation shortfall rather than a temporary pause in the run-rate. The burden of proof has shifted to GPT-6.3 Astra.**
 
 ## Executive summary
 
-The recent debate around OpenAI’s growth has produced two seemingly contradictory narratives.
+When this note was first written, the debate around OpenAI looked like two narratives that could be reconciled. The Wall Street Journal reported that OpenAI's annualised revenue run-rate stalled at approximately $50bn during October and November, nearly 20% below internal Q4 expectations. CFO Sarah Friar, at the Wells Fargo TMT Summit, reportedly indicated Q4 growth similar to Q3, both year-on-year and in sequential dollar terms.
 
-On one side, the Wall Street Journal reports that OpenAI’s annualised revenue run-rate stalled at approximately $50bn during October and November, nearly 20% below its internal fourth-quarter expectations. On the other, CFO Sarah Friar, speaking at the Wells Fargo TMT Summit, reportedly indicated that Q4 revenue growth should be similar to Q3, both year-on-year and in terms of sequential dollar growth.
+That reconciliation still holds arithmetically. OpenAI can deliver approximately $12.5–13bn of Q4 revenue, or 25–33% sequential growth, simply by holding its September exit pace. Q4 benefits from acceleration already banked in Q3.
 
-The two narratives are not necessarily contradictory.
+But the second WSJ report, based on internal figures, changes the balance of evidence. It shows:
 
-The key distinction is between growth in reported quarterly revenue and growth in the underlying revenue run-rate. OpenAI can deliver approximately $12.5–13bn of Q4 revenue, representing 25–33% sequential growth, while maintaining an annualised revenue run-rate of approximately $50bn at quarter-end.
+- **Misses across nearly every segment:** OpenAI trailed Q4 revenue targets in nearly every segment in November, with the business product reportedly 42% behind its internal Q4 goal.
+- **Enterprise near standstill:** Corporate sales grew 1% from October to November, consumer 6%, total 3%.
+- **Sharp falls at key customers:** GitHub, Jane Street and OpenRouter were collectively spending 95% less on premium GPT-6.2 Astra than on its predecessor shortly after its launch. That accounted for roughly half of Astra's revenue shortfall.
+- **Share loss to Google:** OpenRouter data suggests OpenAI lost share to Google's Gemini 4 Neon, reversing some summer gains.
+- **Price cuts and advertiser spend:** Price cuts earlier in the year slowed revenue growth, and OpenAI struggled to grow spending among large advertisers.
 
-That is because the Q4 revenue figure benefits from the substantial acceleration already achieved during Q3. It does not necessarily require further acceleration in the underlying monthly revenue trajectory.
+My interpretation is now more bearish. Headline revenue growth remains extraordinary. But the quality of that growth looks weaker than the Q4 revenue arithmetic suggests. Enterprise is barely growing, pricing power is eroding, the largest API spenders switch providers almost immediately, and the revenue trajectory now hinges on individual model launches.
 
-The bullish interpretation is therefore credible, but should not be overstated. Wells Fargo’s commentary supports Q4 revenue above $12.5bn and potentially around $13bn. It does not establish another 49% sequential percentage growth quarter or a $65bn-plus exit run-rate.
+That is a harder business to underwrite against approximately $750bn of computing commitments. The investment debate has moved from AI adoption to revenue conversion, pricing power and returns on capital, and the latest evidence goes against OpenAI on each.
 
-My overall interpretation is that OpenAI remains an extraordinarily fast-growing business, but the market is increasingly questioning whether its monetisation trajectory can support the enormous infrastructure commitments and capital requirements associated with its ambitions.
+## 1. What the reports tell us
 
-The investment debate is moving away from AI adoption and towards revenue conversion, monetisation efficiency and returns on capital.
+### WSJ, 3 December: the run-rate plateau
 
-## 1. What the three reports actually tell us
+The WSJ reported that OpenAI ended November with approximately $50bn of annualised revenue, broadly unchanged from the end of September and nearly 20% below its internal Q4 outlook. It attributed the slowdown to weaker-than-expected consumer and enterprise spending after the mixed reception for GPT-6.2.
 
-### Wall Street Journal: the underlying growth concern
+OpenAI's measure combines active subscription revenue with an annual projection of recent usage. It is an annualised snapshot, not conventional SaaS ARR or contracted recurring revenue. The usage-based component is precisely the part most exposed to customers switching models.
 
-The WSJ reported on 3 December that OpenAI ended November with approximately $50bn of annualised revenue, broadly unchanged from the end of September. The figure was reportedly nearly 20% below the company’s internal fourth-quarter outlook.
+The WSJ also highlighted approximately $750bn of planned computing commitments through the end of the decade. The question is not whether OpenAI grows, but whether monetisation keeps pace with those commitments.
 
-The Journal attributed the slowdown principally to weaker-than-expected consumer and enterprise spending, following the strong acceleration experienced during Q3 and the mixed reception for GPT-6.2.
+### WSJ, second report: the internal figures behind the plateau
 
-Importantly, OpenAI’s reported annualised revenue measure combines active subscription revenue with an annual projection of recent product usage. It is therefore not conventional SaaS ARR or contracted recurring revenue, but an annualised snapshot of the company’s current revenue generation.
+The follow-up article, based on internal figures seen by the Journal, shows the plateau is not a single-line or timing issue:
 
-The distinction matters because a flat run-rate does not mean recognised revenue is flat. It means the aggregate pace at which revenue is being generated has not materially increased over the period.
+- **Business product:** about 42% behind its internal Q4 revenue goal.
+- **Monthly growth (October to November):** corporate +1%, consumer +6%, total +3%, described as a sharp slowdown from the summer and early autumn.
+- **Customer concentration and switching:** three large customers (GitHub, Jane Street, OpenRouter) cut spending on the premium GPT-6.2 Astra by 95% versus its predecessor's launch period. That alone explained roughly half of Astra's shortfall.
+- **Competition:** OpenRouter data indicates share loss to Google's Gemini 4 Neon. The WSJ notes how easily top AI spenders can switch providers.
+- **Pricing:** price cuts earlier in the year slowed revenue growth.
+- **Advertising:** OpenAI struggled to increase spend among large advertisers.
 
-The WSJ also highlighted the broader financial implications: OpenAI has approximately $750bn of planned computing commitments through the end of the decade and substantial ongoing cash requirements.
+Management's response: CEO Sam Altman acknowledged "there was stuff people didn't like about 6.2". GPT-6.3 Astra launched on Friday 11 December, and ChatGPT Plus, Pro and Business subscribers get three times more usage than its predecessor allowed, at no extra cost. A spokesman said the business revenue run-rate doubled in Q3 and that consumer is enabling "the fastest-growing ads platform in history".
 
-The concern is therefore not simply whether OpenAI can grow revenue. It is whether the rate of monetisation will be sufficient to support the scale of its future commitments.
+![OpenAI October to November growth by segment](img/openai-oct-nov-growth.png)
 
-### Wells Fargo: management pushes back on the slowdown narrative
+### Wells Fargo, 7 December: management pushes back
 
-At the Wells Fargo TMT Summit on 7 December, CFO Sarah Friar reportedly reiterated that Q3 revenue was approximately $10bn, representing 140–150% year-on-year growth.
+Friar reportedly reiterated Q3 revenue of approximately $10bn (140–150% year-on-year) and guided to similar year-on-year growth and similar sequential dollar growth in Q4. Wells Fargo reads this as Q4 revenue above $12.5bn, with roughly $3bn of incremental revenue.
 
-More importantly, she indicated that Q4 should see similar year-on-year revenue growth and similar sequential dollar growth. The Wells Fargo interpretation is that this implies Q4 revenue above $12.5bn, with approximately $3bn of incremental quarterly revenue.
+Similar sequential dollar growth is not the same as repeating Q3's 49% percentage growth. Repeating Q3's $3.3bn increase gives about $13.3bn, not $15bn.
 
-This is important because it directly challenges the suggestion that Q4 revenue growth has materially deteriorated. However, the wording needs to be interpreted carefully.
+In light of the internal figures, the CFO commentary reads less as a rebuttal and more as confirmation that the Q4 number rests on the Q3 exit rate rather than on fresh momentum.
 
-Similar sequential dollar growth is not the same as repeating Q3’s sequential percentage growth. Q3 revenue increased by approximately $3.3bn, from $6.7bn to $10bn. Repeating that dollar increase would produce Q4 revenue of approximately $13.3bn, not $15bn.
+### Financial Times: the $35bn framework and comparability
 
-That is the more appropriate interpretation of the Wells Fargo commentary.
+An approximately $35bn FY2026 revenue expectation implies Q4 revenue of around $12.6bn, consistent with a flat $50bn run-rate. The FT's October reporting also showed OpenAI's September run-rate was closer to $50bn than the roughly $70bn previously circulated, reflecting different treatment of cloud-partner revenue versus Anthropic. Not all AI run-rates are calculated on the same basis.
 
-### Financial Times: the $35bn full-year revenue framework
-
-The Financial Times figures referenced in the supplied research provide another useful cross-check.
-
-The approximately $35bn FY2026 revenue expectation is consistent with Q4 revenue of around $12.6bn, assuming the Q1–Q3 figures of $5.7bn, $6.7bn and $10bn. This is broadly consistent with both the Wells Fargo interpretation and the $50bn run-rate reported by the WSJ.
-
-The FT has also previously highlighted an important comparability issue in OpenAI’s annualised revenue reporting. Its October reporting indicated that OpenAI’s September run-rate was closer to $50bn than the approximately $70bn previously circulated. The discrepancy reflected differences in the treatment of cloud-partner revenue when comparing OpenAI with Anthropic.
-
-This is a critical qualification: not all reported AI revenue run-rates are calculated on the same basis.
-
-## 2. Reconciling the quarterly revenue numbers
-
-OpenAI’s reported quarterly revenue trajectory is impressive.
+## 2. Reconciling the quarterly numbers
 
 | $bn | Q1 2026 | Q2 2026 | Q3 2026 |
 |---|---:|---:|---:|
@@ -72,142 +69,116 @@ OpenAI’s reported quarterly revenue trajectory is impressive.
 
 ![OpenAI quarterly revenue: reported and Q4 scenarios](img/openai-quarterly-revenue.png)
 
-The important question is what Q4 should look like. There are several ways to interpret the available commentary:
+| Q4 assumption | Q4 revenue | FY2026 revenue | Q/Q growth | Likelihood after second WSJ report |
+|---|---:|---:|---:|---|
+| Similar YoY growth | $11.5–12.0bn | $33.9–34.4bn | 15–20% | More plausible |
+| $50bn run-rate maintained | $12.5bn | $34.9bn | 25% | Central |
+| FT $35bn FY assumption | $12.6bn | $35.0bn | 26% | Central |
+| Wells Fargo: similar dollar growth | $13.0–13.3bn | $35.4–35.7bn | 30–33% | Requires December re-acceleration |
+| Repeat Q3 percentage growth | $14.9bn | $37.3bn | 49% | Now very unlikely |
 
-| Q4 assumption | Q4 revenue | FY2026 revenue | Q/Q growth |
-|---|---:|---:|---:|
-| Similar YoY growth | $11.5–12.0bn | $33.9–34.4bn | 15–20% |
-| $50bn ARR maintained | $12.5bn | $34.9bn | 25% |
-| FT $35bn FY assumption | $12.6bn | $35.0bn | 26% |
-| Wells Fargo: similar dollar growth | $13.0–13.3bn | $35.4–35.7bn | 30–33% |
-| Repeat Q3 sequential percentage growth | $14.9bn | $37.3bn | 49% |
-
-The last scenario is a mathematical extrapolation, not the central Wells Fargo interpretation.
-
-The important observation is that the $35bn FY revenue expectation and the $50bn exit run-rate can coexist.
-
-Q3 revenue of $10bn represents average monthly revenue of approximately $3.33bn. However, a $50bn annualised run-rate at September-end implies a monthly revenue equivalent of approximately $4.17bn.
-
-Maintaining that September pace throughout Q4 would generate: **$4.17bn × 3 = $12.5bn.**
-
-This would represent 25% sequential quarterly revenue growth despite zero further growth in the underlying monthly run-rate during Q4.
+Q3 revenue of $10bn is an average month of about $3.33bn. A $50bn September exit run-rate is about $4.17bn per month. Holding that pace gives $4.17bn × 3 = **$12.5bn**, or 25% sequential growth with zero further run-rate growth.
 
 ![Monthly revenue pace](img/openai-monthly-pace.png)
 
-That is the central reconciliation between the bullish Wells Fargo commentary and the more cautious WSJ reporting.
+The second WSJ report narrows the realistic range. With total revenue up only 3% month-on-month into November, the Wells Fargo case needs December to step up to about $5bn. The bull case needs about $6.6bn. A 3% monthly trajectory is consistent with a run-rate hovering near $50bn, not with a large December inflection. The centre of gravity is now $12.5–12.6bn, with downside risk if enterprise remains flat.
 
-## 3. What does the $50bn plateau actually mean?
+## 3. What the $50bn plateau now means
 
-The reported $50bn annualised revenue figure is arguably the most important number in the current debate.
+The plateau previously could be read as a pause after a very strong Q3. The internal figures make that reading harder:
 
-If the same methodology produces approximately $50bn at both September-end and November-end, it suggests that the aggregate revenue generation pace has stopped increasing over that period. However, it does not establish that:
+- **It is broad:** nearly every segment trailed target, not one weak line offsetting strength elsewhere.
+- **Enterprise is the weak point:** the segment most important to durable, high-value recurring revenue grew 1% month-on-month.
+- **It is model-dependent:** revenue moved with the reception of a single model release, which implies limited lock-in.
+- **Pricing is under pressure:** earlier price cuts slowed growth, and competition from Google and Anthropic suggests further pressure.
 
-- Recognised quarterly revenue has stopped growing.
-- Every business line has stopped expanding.
-- Customer retention has deteriorated.
-- AI demand has structurally weakened.
+The plateau still does not establish that recognised quarterly revenue is falling or that AI demand has structurally weakened. It does suggest OpenAI is capturing less of that demand, at lower prices, than its plan assumed.
 
-The composition of revenue is important. Consumer subscriptions, enterprise contracts, usage-based revenue and advertising can all move in different directions. Growth in one area could be offset by weaker monetisation elsewhere.
+## 4. Consumer and advertising: a weaker counter-argument
 
-There is also a distinction between OpenAI’s own revenue measurement and the gross-basis figures used in some comparisons with Anthropic. The Financial Times’ October reporting highlighted this issue, noting that Anthropic includes revenue from cloud partners such as AWS and Google Cloud, whereas OpenAI’s reported measure does not treat those revenues in the same way.
+The Wells Fargo commentary points to about 200m weekly active users added in Q3, taking the total to about 1.2bn. Advertising reportedly reached about $2bn in 2.5 months, versus seven months for the first $1bn. Friar later cited a $3bn annualised ad run-rate based on Cyber Monday, while cautioning against extrapolating a single day.
 
-Consequently, headline ARR comparisons between the two businesses need to be treated cautiously. Nevertheless, the WSJ’s reported plateau remains a relevant indicator of momentum, particularly given the company’s internal expectations.
-
-## 4. Consumer adoption and advertising provide an important counterargument
-
-The Wells Fargo commentary also highlights continued strength in consumer adoption. OpenAI reportedly added approximately 200m weekly active users during Q3, taking total weekly active users to approximately 1.2bn. That provides an enormous potential monetisation opportunity.
-
-Advertising is particularly interesting. According to the commentary, advertising revenue reached approximately $2bn after just 2.5 months, compared with seven months to achieve the first $1bn. The business also reportedly maintained momentum through the Black Friday and Cyber Monday period.
-
-Separately, Sarah Friar subsequently referenced a $3bn annualised advertising run-rate based on Cyber Monday performance, while cautioning that a single day’s revenue should not be extrapolated as a sustainable run-rate.
-
-The direction of travel is encouraging, but the distinction between advertising revenue actually recognised and an annualised extrapolation is important. The wider question remains whether this growth is sufficient to offset any moderation in consumer subscriptions or enterprise spending.
+Consumer remains the stronger segment at +6% month-on-month. But the WSJ's finding that OpenAI struggled to grow spend among large advertisers tempers the ad story. Early ad growth appears driven by breadth rather than depth of spend from the largest budgets. A one-day annualised figure should not carry the investment case.
 
 User growth is not automatically revenue growth, and revenue growth is not automatically profitable growth.
 
-## 5. The competitive position: Anthropic is an increasingly important comparison
+## 5. Competition: switching costs are low
 
-The competitive dynamic with Anthropic is becoming more relevant to the investment debate. Anthropic has demonstrated substantial growth in coding and productivity applications, areas where customers may be willing to pay for demonstrable productivity improvements.
+The competitive picture has widened from Anthropic alone to include Google.
 
-The important question is whether OpenAI’s recent slowdown represents:
+- **Anthropic:** continued strength in coding and productivity, where customers pay for measurable output.
+- **Google:** OpenRouter data indicates Gemini 4 Neon took share from OpenAI, reversing summer gains.
+- **Customer behaviour:** sophisticated API buyers such as GitHub, Jane Street and OpenRouter route spend to the best model almost immediately.
 
-1. A temporary pause following the strong Q3 acceleration.
-2. A broader moderation in consumer and enterprise monetisation.
-3. A redistribution of market share towards competing AI providers.
+This is the most important analytical change. If the largest spenders switch at a moment's notice, model-provider revenue behaves more like a series of product cycles than recurring software revenue. That argues for a lower multiple on run-rate figures, and it makes OpenAI's revenue more volatile than its capital commitments.
 
-These explanations have very different implications. If Anthropic is gaining share while aggregate AI spending continues to expand, the infrastructure opportunity could remain strong even if OpenAI’s individual growth rate moderates. Conversely, if the combined market’s revenue growth also slows, that would raise more fundamental questions about the industry’s ability to monetise the enormous capital being deployed.
+The three possible explanations for the slowdown now look weighted towards the more bearish two:
 
-The comparison also needs to account for the differing treatment of cloud-partner revenue in the two companies’ reported run-rates.
+1. A temporary pause after the Q3 acceleration. Less likely given breadth of the miss.
+2. A broader moderation in monetisation. Supported by enterprise +1% and price cuts.
+3. Share redistribution to competing providers. Supported by OpenRouter data on Google and Anthropic's momentum.
 
 ## 6. Public-market implications
 
-The read-through for listed technology companies is not uniformly negative.
+The read-through is not uniformly negative, but the balance has moved against OpenAI-concentrated exposures.
 
 ### NVIDIA and AMD
 
-The key variable is aggregate demand for AI compute rather than the individual success of OpenAI. A slowdown at OpenAI does not necessarily imply weaker industry demand if workloads migrate towards Anthropic or other providers. However, the industry must ultimately demonstrate that infrastructure spending is supported by monetisable workloads and attractive returns.
+Aggregate compute demand still matters more than which lab wins. If workloads migrate to Google and Anthropic, industry demand can hold up. But Google's share gains partly favour its in-house TPUs over merchant GPUs, and falling model prices compress the revenue pool that ultimately funds accelerator spend.
 
-### Oracle and other infrastructure counterparties
+### Oracle, CoreWeave and concentrated counterparties
 
-OpenAI-specific execution is more consequential for companies with concentrated exposure to its future infrastructure commitments. The scale of planned computing expenditure raises questions around funding capacity, deployment schedules and the economics of contracted capacity. A slower revenue trajectory could affect the timing and attractiveness of these commitments even if the broader AI opportunity remains intact.
+This is where the bearish reframing bites hardest. Exposure to OpenAI's commitments depends on OpenAI's funding capacity. Enterprise growth of 1% a month, model-dependent revenue and price competition all raise the risk of delayed deployment schedules, renegotiation or slower ramp of contracted capacity.
 
 ### Microsoft, Amazon and Alphabet
 
-The hyperscalers have more diversified AI exposure. A change in model-provider market share does not necessarily mean a reduction in cloud demand. The more relevant question is who captures the economics of hosting, model development and AI workload consumption.
+Hyperscalers are better positioned. Alphabet looks like a relative winner if Gemini 4 Neon's share gains persist. Amazon benefits through Anthropic. Microsoft's exposure is more mixed given its OpenAI relationship, although it also hosts other models.
 
 ### Application software
 
-For application software companies, the critical issue is whether AI adoption translates into incremental customer spending and measurable productivity improvements. Model-provider revenue growth should not automatically be equated with application-software ARR growth. Increasing competition between model providers could also lower model costs, benefiting software developers while putting pressure on the economics of the underlying AI platforms.
+Lower model prices and intense lab competition reduce input costs for application software vendors. That is a modest positive, provided they can show customers measurable productivity gains. Model-provider revenue growth should not be read as application-software ARR growth.
 
-## 7. What should investors watch next?
+## 7. What to watch next
 
-The next set of disclosures needs to provide more than another headline quarterly revenue figure. Four metrics are particularly important:
+1. **GPT-6.3 Astra reception:** do GitHub, Jane Street, OpenRouter and similar buyers return? OpenRouter share data is the fastest indicator.
+2. **December exit run-rate:** has OpenAI moved meaningfully above $50bn, or has the plateau persisted into year-end?
+3. **Enterprise growth:** does the business product recover from 1% monthly growth and the 42% miss against target?
+4. **Pricing and monetisation efficiency:** does the threefold usage allowance for 6.3 Astra subscribers lift engagement without diluting revenue per user and margins?
+5. **Gross profit and cash generation:** can OpenAI support its computing commitments while revenue is this sensitive to model launches?
 
-1. **December exit run-rate:** Has OpenAI moved meaningfully above the reported $50bn November level, or has the plateau persisted?
-2. **Revenue composition:** Is enterprise, advertising and subscription growth offsetting weaker areas, and how much of the revenue is genuinely recurring?
-3. **Monetisation efficiency:** Is revenue growing proportionately with user numbers and compute consumption, or is OpenAI having to spend increasingly more to generate incremental revenue?
-4. **Gross profit and cash generation:** Can the company support its enormous computing commitments while improving its underlying economics?
+## Conclusion: momentum and quality, not just size
 
-These metrics will ultimately determine whether the business can sustain the growth expectations embedded in its valuation.
+I would still be cautious about the extremes. A flat $50bn run-rate supports about $12.5bn of Q4 revenue, so the bearish case overreaches if it claims revenue is declining. And at about $35bn of annual revenue, OpenAI remains one of the fastest-growing businesses of its scale.
 
-## Conclusion: the debate is about momentum, not the absolute size of the business
+But the balance of evidence is now more bearish than when this note was first written:
 
-I would be cautious about both extremes of the current narrative.
+- The bull case of another 49% sequential quarter is now very unlikely, and even the Wells Fargo $13bn-plus case needs a December re-acceleration the November data does not show.
+- The slowdown is broad-based, led by enterprise, and linked to price cuts and low switching costs.
+- Revenue is becoming dependent on individual model launches, while the cost base and computing commitments are fixed and enormous.
 
-The bullish interpretation overreaches if it treats the Wells Fargo commentary as evidence that another 49% sequential revenue growth quarter is likely. Similar sequential dollar growth points towards approximately $13bn of Q4 revenue, not $15bn.
-
-Equally, the bearish interpretation overreaches if it treats a flat $50bn annualised run-rate as evidence that quarterly revenue is declining. The September exit pace alone is sufficient to support approximately $12.5bn of Q4 revenue, even without further growth in the underlying monthly revenue trajectory.
-
-The more interesting conclusion is that OpenAI can still be growing at an extraordinary rate while simultaneously disappointing against the expectations embedded in its investment and valuation narrative.
-
-At approximately $35bn of annual revenue, OpenAI would already be one of the fastest-growing businesses of its scale. But that needs to be considered against the enormous computing commitments, operating losses and capital requirements associated with its ambitions.
-
-Ultimately, the question is no longer simply whether AI demand is growing. It clearly is. The question is whether OpenAI can convert its extraordinary adoption into sufficiently rapid, durable and profitable revenue growth to justify the scale of capital being committed to the opportunity.
-
-For investors, the December exit run-rate, revenue composition and gross profit trajectory will tell us considerably more than the headline Q4 revenue number.
+The question is no longer whether AI demand is growing. It is whether OpenAI can hold pricing and share in a market where its largest customers switch providers immediately. Until GPT-6.3 Astra demonstrates a sustained re-acceleration, particularly in enterprise, investors should treat the $50bn plateau as a monetisation problem rather than a pause.
 
 ## Supporting forecast summary
 
-**OpenAI: FY2026 revenue and exit-rate scenarios.** All figures in US dollars; estimates and calculations, not audited results or formal guidance.
+**OpenAI: FY2026 revenue and exit-rate scenarios.** All figures in US dollars. Estimates and calculations, not audited results or formal guidance.
 
 | Scenario | Q4 revenue | FY revenue | Interpretation |
 |---|---:|---:|---|
-| Conservative | $11.5–12bn | $33.9–34.4bn | Similar YoY growth |
-| Flat run-rate | $12.5bn | $34.9bn | No further exit-rate growth |
-| Central | $12.6–13.3bn | $35–35.7bn | FT / Wells Fargo |
-| Bull case | $14.9bn | $37.3bn | Repeat Q3 sequential percentage growth |
+| Bear | $11.5–12bn | $33.9–34.4bn | Similar YoY growth; enterprise stays flat |
+| Central | $12.5–12.6bn | $34.9–35bn | Flat run-rate / FT $35bn |
+| Wells Fargo | $13.0–13.3bn | $35.4–35.7bn | Needs December step-up to about $5bn |
+| Bull | $14.9bn | $37.3bn | Repeat Q3 percentage growth; now very unlikely |
 
 ## Source register
 
-1. **The Wall Street Journal, 3 December 2026:** [OpenAI Trails Internal Targets in Year-End Push to Increase Revenue](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56). Principal source for the $50bn November run-rate, internal target shortfall, spending trends and infrastructure commitments. See also [Reuters’ summary](https://hk.marketscreener.com/news/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-ce7851d2d98dfe23).
-2. **Wells Fargo TMT Summit, 7 December 2026:** CFO commentary as reproduced in the Wells Fargo note, also reported by Yahoo Finance (“OpenAI CFO Sarah Friar reportedly counters revenue slowdown narrative”). An official public transcript was not available in the reporting verified.
-3. **Financial Times, October 2026:** reporting on OpenAI’s September annualised revenue and the discrepancy with earlier ~$70bn figures, summarised by Reuters (“OpenAI’s annualized revenue $20 billion less than previously signaled, FT reports”); see also [FinanceFeeds](https://financefeeds.com/openais-revenue-shrinks-by-20b-after-accounting/). The $35bn FY2026 assumption is the figure identified in the supplied research, not independently verified guidance.
-4. **OpenAI CFO advertising commentary:** reporting on Sarah Friar’s Cyber Monday advertising comments, distinguishing actual advertising growth from a one-day annualised figure.
+1. **The Wall Street Journal, 3 December 2026:** [OpenAI Trails Internal Targets in Year-End Push to Increase Revenue](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56). $50bn November run-rate, internal target shortfall and infrastructure commitments. See also [Reuters' summary](https://hk.marketscreener.com/news/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-ce7851d2d98dfe23).
+2. **The Wall Street Journal, December 2026:** "OpenAI Financials Show Just How Much It Has Riding on New Model Launches". Segment growth, 42% business-product miss, GitHub/Jane Street/OpenRouter spend, Gemini 4 Neon share loss and GPT-6.3 Astra. Read via [P Equity Research on X](https://x.com/pequityresearch/status/2131536080851935564), which reproduces article screenshots.
+3. **Wells Fargo TMT Summit, 7 December 2026:** CFO commentary as reproduced in the Wells Fargo note, also reported by Yahoo Finance. An official public transcript was not available in the reporting verified.
+4. **Financial Times, October 2026:** September run-rate and the discrepancy with earlier ~$70bn figures, summarised by Reuters; see also [FinanceFeeds](https://financefeeds.com/openais-revenue-shrinks-by-20b-after-accounting/). The $35bn FY2026 figure is from supplied research, not verified guidance.
+5. **OpenAI CFO advertising commentary:** Sarah Friar's Cyber Monday comments on a $3bn annualised ad run-rate.
 
 ## Final investment view
 
-OpenAI’s growth has not necessarily stopped; what appears to have stopped is the acceleration in its revenue run-rate.
+OpenAI's growth has not stopped, but the evidence now points to a monetisation problem rather than a pause: enterprise is flat, pricing is falling, and the largest customers switch providers at will.
 
-That distinction is important because it allows both the WSJ and Wells Fargo narratives to be true. The real debate is whether the $50bn plateau is a temporary consolidation before another leg of growth, or whether it marks a more structural moderation in monetisation.
-
-For the public markets, that is a much more interesting question than whether Q4 revenue comes in at $12.5bn or $13bn.
+The $50bn plateau is more likely a structural moderation than a consolidation before the next leg, unless GPT-6.3 Astra proves otherwise. For public markets, that favours diversified hyperscalers, particularly Alphabet, over OpenAI-concentrated infrastructure counterparties.
