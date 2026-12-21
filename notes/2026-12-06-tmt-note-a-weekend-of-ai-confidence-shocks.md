@@ -1,6 +1,6 @@
 # OpenAI: from a run-rate pause to a monetisation problem
 
-*Updated 13 December 2026. Consolidated research note, reframed after the second WSJ report on OpenAI's internal figures.*
+*Updated 21 December 2026. Consolidated research note, reframed after the second WSJ report on OpenAI's internal figures (13 December), with the FT's report on tighter lending terms added (21 December).*
 
 > **OpenAI's growth has not stopped, but the evidence now points to a broad-based monetisation shortfall rather than a temporary pause in the run-rate. The burden of proof has shifted to GPT-6.3 Astra.**
 
@@ -20,7 +20,7 @@ But the second WSJ report, based on internal figures, changes the balance of evi
 
 My interpretation is now more bearish. Headline revenue growth remains extraordinary. But the quality of that growth looks weaker than the Q4 revenue arithmetic suggests. Enterprise is barely growing, pricing power is eroding, the largest API spenders switch providers almost immediately, and the revenue trajectory now hinges on individual model launches.
 
-That is a harder business to underwrite against approximately $750bn of computing commitments. The investment debate has moved from AI adoption to revenue conversion, pricing power and returns on capital, and the latest evidence goes against OpenAI on each.
+That is a harder business to underwrite against approximately $750bn of computing commitments. The FT now reports that lenders agree: chip-backed financing terms for OpenAI are tightening, and equity demand has weakened (section 8). The investment debate has moved from AI adoption to revenue conversion, pricing power and returns on capital, and the latest evidence goes against OpenAI on each.
 
 ## 1. What the reports tell us
 
@@ -146,6 +146,63 @@ Lower model prices and intense lab competition reduce input costs for applicatio
 4. **Pricing and monetisation efficiency:** does the threefold usage allowance for 6.3 Astra subscribers lift engagement without diluting revenue per user and margins?
 5. **Gross profit and cash generation:** can OpenAI support its computing commitments while revenue is this sensitive to model launches?
 
+## 8. Update, 21 December 2026: lenders tighten terms (FT)
+
+> **The monetisation problem is now a financing problem. Lenders and equity investors are pricing OpenAI's credit more harshly, and growth rates between the frontier labs may diverge.**
+
+### What the FT reports
+
+**Financing terms**
+- Lenders on chip-backed deals are asking for tenors as short as 3 years, against the typical 5.
+- Private capital firms want debt repaid in full by the end of the lease.
+- OpenAI has no credit rating from the major agencies, so it cannot issue corporate bonds and relies on more expensive routes.
+- Neoclouds such as CoreWeave that borrow against OpenAI contracts may in future need Nvidia credit support.
+- Jalapeño, OpenAI's custom chip with Broadcom, needs tens of billions of financing, most of which Broadcom has agreed to backstop.
+
+**Balance sheet**
+- Planned spend of $600bn on chips, compute and infrastructure through 2030.
+- About $130bn of cash and equivalents at end-September; on course to lose about $45bn this year.
+
+**Equity**
+- Still finalising a $20bn round, cut from a September target of $30bn at a valuation of at least $1.4tn after limited demand.
+- IPO pushed out. Anthropic listed last month.
+
+**Context**
+- Chip-backed debt deals passed $230bn by December.
+- One investor: OpenAI must "either show revenue growth inflection, or … sell compute capacity. … The current state can't continue."
+
+### Implied numbers
+
+| Measure | Calculation | Result |
+|---|---|---|
+| Annual principal repayment, 5-year tenor | 1 ÷ 5 | 20% a year |
+| Annual principal repayment, 3-year tenor | 1 ÷ 3 | ~33% a year (~1.7x) |
+| Planned spend run-rate | $600bn ÷ ~4 years | ~$150bn a year |
+| Cash cover of one year's planned spend | $130bn ÷ $150bn | <1 year |
+| Cash ÷ annual loss | $130bn ÷ $45bn | ~2.9 years (excludes capex ramp) |
+
+An accounting loss is not the same as cash burn, so the runway figure is indicative only.
+
+### Interpretation
+
+- **Shorter tenors raise the bar:** on depreciating GPUs, a 3-year amortisation demands roughly 1.7x the annual debt service of a 5-year loan. That forces faster monetisation of each tranche of compute, exactly where sections 2–5 show weakness.
+- **Credit risk is migrating to suppliers:** Broadcom's backstop on Jalapeño and potential Nvidia support for neocloud debt move OpenAI risk onto chip vendors' balance sheets. Watch AVGO and NVDA disclosures on guarantees and vendor financing.
+- **Counterparty risk sharpens:** this reinforces the section 6 view on Oracle, CoreWeave and other OpenAI-concentrated counterparties.
+- **Divergence with Anthropic:** one private capital executive notes that Anthropic "is growing, their outlook is good and they still need financing", whereas securing credit for OpenAI "is getting harder".
+- **Two exits, both with read-across:** a revenue inflection probably means aggressive pricing, which adds to the Q4 token price war. Selling compute capacity would help capacity-constrained rivals.
+
+### Points to challenge
+
+- Sourcing is anonymous, and much of the detail rests on "one of the people".
+- The FT itself notes that depreciation concerns over chip-backed debt are industry-wide. The OpenAI-specific exposure rests on one analyst's view, citing a year-long "code red".
+
+## 9. What to watch next: financing additions
+
+1. **Closing of the $20bn round:** final size, valuation versus $1.4tn, and investor mix.
+2. **Tenor and structure of new chip-backed deals:** whether 3-year terms become standard for OpenAI-linked facilities.
+3. **Vendor support:** Broadcom and Nvidia guarantees, and any credit support for CoreWeave-style financings.
+4. **Compute resales:** any sign that OpenAI is selling or subleasing capacity.
+
 ## Conclusion: momentum and quality, not just size
 
 I would still be cautious about the extremes. A flat $50bn run-rate supports about $12.5bn of Q4 revenue, so the bearish case overreaches if it claims revenue is declining. And at about $35bn of annual revenue, OpenAI remains one of the fastest-growing businesses of its scale.
@@ -155,6 +212,7 @@ But the balance of evidence is now more bearish than when this note was first wr
 - The bull case of another 49% sequential quarter is now very unlikely, and even the Wells Fargo $13bn-plus case needs a December re-acceleration the November data does not show.
 - The slowdown is broad-based, led by enterprise, and linked to price cuts and low switching costs.
 - Revenue is becoming dependent on individual model launches, while the cost base and computing commitments are fixed and enormous.
+- Financing is tightening: shorter tenors, full repayment by lease end, supplier backstops and a downsized equity round.
 
 The question is no longer whether AI demand is growing. It is whether OpenAI can hold pricing and share in a market where its largest customers switch providers immediately. Until GPT-6.3 Astra demonstrates a sustained re-acceleration, particularly in enterprise, investors should treat the $50bn plateau as a monetisation problem rather than a pause.
 
@@ -176,9 +234,10 @@ The question is no longer whether AI demand is growing. It is whether OpenAI can
 3. **Wells Fargo TMT Summit, 7 December 2026:** CFO commentary as reproduced in the Wells Fargo note, also reported by Yahoo Finance. An official public transcript was not available in the reporting verified.
 4. **Financial Times, October 2026:** September run-rate and the discrepancy with earlier ~$70bn figures, summarised by Reuters; see also [FinanceFeeds](https://financefeeds.com/openais-revenue-shrinks-by-20b-after-accounting/). The $35bn FY2026 figure is from supplied research, not verified guidance.
 5. **OpenAI CFO advertising commentary:** Sarah Friar's Cyber Monday comments on a $3bn annualised ad run-rate.
+6. **Financial Times, 20 December 2026:** report on lenders imposing stricter criteria on OpenAI's chip-backed financing, its $20bn equity round and Anthropic's IPO. Text supplied; URL not recorded.
 
 ## Final investment view
 
 OpenAI's growth has not stopped, but the evidence now points to a monetisation problem rather than a pause: enterprise is flat, pricing is falling, and the largest customers switch providers at will.
 
-The $50bn plateau is more likely a structural moderation than a consolidation before the next leg, unless GPT-6.3 Astra proves otherwise. For public markets, that favours diversified hyperscalers, particularly Alphabet, over OpenAI-concentrated infrastructure counterparties.
+The $50bn plateau is more likely a structural moderation than a consolidation before the next leg, unless GPT-6.3 Astra proves otherwise. Tighter lending terms now put a clock on that proof. For public markets, that favours diversified hyperscalers, particularly Alphabet, over OpenAI-concentrated infrastructure counterparties.
